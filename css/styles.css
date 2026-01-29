@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.page {
+  padding: 40px;
+}
+
+.product-card {
+  max-width: 300px;
+}
